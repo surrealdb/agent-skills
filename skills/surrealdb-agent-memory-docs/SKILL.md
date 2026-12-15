@@ -4,7 +4,7 @@ description: "Look up official SurrealDB Agent Memory (formerly Spectron) docume
 allowed-tools: WebFetch(domain:surrealdb.com), Bash(curl -s https://surrealdb.com/*), Bash(ssh surrealdb.sh *)
 metadata:
   author: surrealdb
-  version: "0.1.0"
+  version: "0.2.0"
 ---
 
 # SurrealDB Agent Memory Documentation
@@ -28,29 +28,31 @@ Some pages still say "Spectron", so search for both names.
 
 ## Section map
 
-All paths are relative to `https://surrealdb.com/docs/agent-memory/`. Append `.md`.
+All paths are relative to `https://surrealdb.com/docs/agent-memory/`. Append `.md`. A path that ends in `/` is a folder of pages, listed on its section hub.
 
 | Path | Use for |
 | --- | --- |
-| `welcome/`, `quickstarts/` | What it is; hosted, SurrealDB Cloud, and embedded setup |
-| `architecture/`, `mental-model/` | Principles, tri-temporal model, contexts and scope, sessions, categories, provenance |
-| `memory-and-knowledge` (hub) | Index of the sections below |
-| `ingest/authoritative/`, `ingest/experiential/` | Uploading documents, bulk import, knowledge nodes, multimodal content, `remember` |
-| `sessions/` | Creating sessions, adding turns, chat sessions, state and diffs |
-| `retrieve/` | `recall`, hybrid search, BM25, graph traversal |
-| `reasoning/` | Extraction, reconciliation and supersession, authority, temporal validity |
-| `operations/`, `tuning/` | `reflect`, `forget`, profiles; models per stage, caching, ontology |
-| `integrations/` | `sdks/`, `mcp-server/` (per coding assistant), `frameworks/`, `ai-sdks/`, `surfaces/` (REST, embedded, filesystem view), voice, automation, observability |
-| `cookbooks/` | `build/` end-to-end agents, `migrate/` (from mem0, Zep, LangMem, vector stores), `patterns/` |
-| `reference/` | REST and management API, SDK methods, MCP tools, CLI, configuration, data model, errors |
+| `welcome/` | What it is and how it works |
+| (hub page `agent-memory.md`) | Quickstarts: hosted, SurrealDB Cloud, and embedded setup |
+| `learn/architecture/`, `learn/mental-model/` | Principles, tri-temporal model, contexts and scope, sessions, categories, provenance |
+| `learn` (hub) | Index of the `learn/` sections below |
+| `learn/ingest/authoritative/`, `learn/ingest/experiential/` | Uploading documents, bulk import, knowledge nodes, multimodal content, `remember` |
+| `learn/sessions/` | Creating sessions, adding turns, chat sessions, state and diffs |
+| `learn/retrieve/` | `recall`, hybrid search, BM25, graph traversal |
+| `learn/reasoning/` | Extraction, reconciliation and supersession, authority, temporal validity |
+| `learn/operations/`, `learn/tuning/` | `reflect`, `forget`, profiles; models per stage, caching, ontology |
+| `operate/` | Cloud, dedicated clusters, Enterprise deployments and configuration |
+| `integrations/` | `mcp-server/` (per coding assistant), `frameworks/`, `ai-sdks/`, `surfaces/` (REST, embedded, filesystem view), voice, automation, observability |
+| `cookbooks/` | `build/` end-to-end agents, `migrate/` (from mem0, Zep, LangMem, vector stores), `patterns/`, `showcase/` |
+| `reference/` | REST and management API, SDK methods (`sdk-javascript`, `sdk-python`, `sdk-kotlin`, `sdk-swift`), MCP tools, CLI, configuration, glossary, errors |
 
-Section hubs are `integrations.md`, `cookbooks.md`, and `reference.md`. The full
+Section hubs are `learn.md`, `integrations.md`, `cookbooks.md`, `operate.md`, and `reference.md`. The full
 site index, including every Agent Memory page, is
 `https://surrealdb.com/docs/llms.txt`.
 
 ```bash
 curl -s https://surrealdb.com/docs/agent-memory.md
-curl -s https://surrealdb.com/docs/agent-memory/retrieve/recall.md
+curl -s https://surrealdb.com/docs/agent-memory/learn/retrieve/recall.md
 ```
 
 ## Optional: grep the docs over SSH
@@ -70,7 +72,7 @@ ssh surrealdb.sh cat /surrealdb/docs/agent-memory/index/retrieve/recall.mdx
 To turn an SSH path into a web URL, strip `/surrealdb/docs/agent-memory/` and
 any leading `index/`, drop `.mdx` (and a trailing `/index`), then append `.md`:
 
-- `…/agent-memory/index/retrieve/recall.mdx` → `/docs/agent-memory/retrieve/recall.md`
+- `…/agent-memory/index/retrieve/recall.mdx` → `/docs/agent-memory/learn/retrieve/recall.md`
 - `…/agent-memory/reference/cli.mdx` → `/docs/agent-memory/reference/cli.md`
 - `…/agent-memory/cookbooks/index.mdx` → `/docs/agent-memory/cookbooks.md`
 - `…/agent-memory/index/index.mdx` → `/docs/agent-memory.md`
