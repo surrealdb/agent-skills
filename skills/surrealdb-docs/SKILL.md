@@ -46,6 +46,8 @@ All paths are relative to `https://surrealdb.com/docs/`. Append `.md`.
 | `integrate/` | Frameworks, AI agents, embedding, migrating from other databases |
 | `operate/` | Cloud instances, self-hosting, observability, `upgrading/` between major versions |
 
+SurrealDB Agent Memory has its own section at `agent-memory/`. For questions about it, use the `surrealdb-agent-memory-docs` skill, or start at `https://surrealdb.com/docs/agent-memory.md`.
+
 ## Bundles
 
 A bundle holds one section or one SDK as a single text file, so one fetch gives
