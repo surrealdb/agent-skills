@@ -5,7 +5,7 @@ title: Maintenance & Operations
 # Maintenance & Operations
 
 Operational commands for versioning, upgrades, readiness checks, storage
-repair, and SurrealML models. These commands are version-sensitive — confirm
+repair, and SurrealML models (db 3.x only). These commands are version-sensitive — confirm
 flags with `surreal db <command> --help` for your installed binary. Use
 `surreal +4.0.1 db <command> --help` to see another version's surface.
 

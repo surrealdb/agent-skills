@@ -198,7 +198,7 @@ maintenance tasks.
 - Opening the SQL shell or piping queries with `surreal sql`
 - Backing up or restoring data with `surreal export` and `surreal import`
 - Gating scripts or CI on server readiness with `surreal is-ready`
-- Upgrading the binary, repairing storage, or managing ML models (`surreal upgrade`, `surreal fix`, `surreal ml`)
+- Upgrading the binary, repairing storage, or importing and exporting SurrealML models on a 3.x database (`surreal upgrade`, `surreal fix`, `surreal ml`)
 
 </details>
 

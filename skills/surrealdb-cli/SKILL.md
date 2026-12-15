@@ -1,9 +1,9 @@
 ---
 name: surrealdb-cli
-description: "Use the `surreal` command-line binary to run a SurrealDB server (in-memory, RocksDB, SurrealKV, or TiKV), open an interactive or piped SQL REPL, import and export databases, check server readiness, install, switch and pin multiple database versions (`surreal +4.0.1 db …`), repair storage, and manage SurrealML models. Use this skill whenever users run, connect to, back up, restore, or operate SurrealDB from the terminal. Triggers: surreal db start, surreal db sql, surreal db import, surreal db export, surreal install, surreal cloud, surreal memory, surreal use, surreal list, surreal upgrade, surreal +VERSION, surreal fix, surreal ml, SurrealDB CLI, surreal server."
+description: "Use the `surreal` command-line binary to run a SurrealDB server (in-memory, RocksDB, SurrealKV, or TiKV), open an interactive or piped SQL REPL, import and export databases, check server readiness, install, switch and pin multiple database versions (`surreal +4.0.1 db …`), and repair storage. It can also import and export SurrealML models on a 3.x database, because SurrealDB 4.0 removed SurrealML. Use this skill whenever users run, connect to, back up, restore, or operate SurrealDB from the terminal. Triggers: surreal db start, surreal db sql, surreal db import, surreal db export, surreal install, surreal cloud, surreal memory, surreal use, surreal list, surreal upgrade, surreal +VERSION, surreal fix, surreal ml, SurrealDB CLI, surreal server."
 metadata:
   author: surrealdb
-  version: "0.2.0"
+  version: "0.2.1"
 ---
 
 # SurrealDB CLI
@@ -158,4 +158,4 @@ surreal db import --endpoint http://localhost:8000 \
 - Running a server and storage backends — [references/start.md](references/start.md)
 - Interactive and piped querying — [references/sql.md](references/sql.md)
 - Importing and exporting data — [references/import-export.md](references/import-export.md)
-- Versioning, upgrades, readiness, repair, and ML models — [references/maintenance.md](references/maintenance.md)
+- Versioning, upgrades, readiness, repair, and SurrealML models on db 3.x — [references/maintenance.md](references/maintenance.md)
