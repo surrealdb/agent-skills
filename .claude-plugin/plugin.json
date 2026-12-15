@@ -1,5 +1,6 @@
 {
   "name": "surrealdb",
+  "version": "0.2.0",
   "description": "Official SurrealDB agent skills: SurrealQL, SDKs, CLI, SurrealKit, vector search, performance and docs lookup.",
   "author": { "name": "SurrealDB", "url": "https://surrealdb.com" },
   "homepage": "https://github.com/surrealdb/agent-skills",
